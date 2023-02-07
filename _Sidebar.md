@@ -1,1 +1,0 @@
-Tehran Securities Exchange (TSE) Library Documentation
